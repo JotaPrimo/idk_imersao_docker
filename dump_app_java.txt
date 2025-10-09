@@ -1,0 +1,194 @@
+2025-10-09 18:42:34
+Full thread dump OpenJDK 64-Bit Server VM (11.0.22-beta+5-202312051806 mixed mode):
+
+Threads class SMR info:
+_java_thread_list=0x00007fa7a8000c30, length=15, elements={
+0x00007fa7f41eb000, 0x00007fa7f41ef800, 0x00007fa7f4204800, 0x00007fa7f4206800,
+0x00007fa7f4208800, 0x00007fa7f420a800, 0x00007fa7f420c800, 0x00007fa7f42ac000,
+0x00007fa7f5206000, 0x00007fa77435f000, 0x00007fa7f5212000, 0x00007fa7f45e7000,
+0x00007fa7f4e53000, 0x00007fa7f4028800, 0x00007fa7a8001000
+}
+
+"Reference Handler" #2 daemon prio=10 os_prio=0 cpu=1.48ms elapsed=736.96s tid=0x00007fa7f41eb000 nid=0xf waiting on condition  [0x00007fa7ca6ed000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@11.0.22-beta/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@11.0.22-beta/Reference.java:241)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@11.0.22-beta/Reference.java:213)
+
+   Locked ownable synchronizers:
+	- None
+
+"Finalizer" #3 daemon prio=8 os_prio=0 cpu=0.23ms elapsed=736.96s tid=0x00007fa7f41ef800 nid=0x10 in Object.wait()  [0x00007fa7ca5ec000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(java.base@11.0.22-beta/Native Method)
+	- waiting on <0x0000000086437050> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@11.0.22-beta/ReferenceQueue.java:155)
+	- waiting to re-lock in wait() <0x0000000086437050> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@11.0.22-beta/ReferenceQueue.java:176)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@11.0.22-beta/Finalizer.java:170)
+
+   Locked ownable synchronizers:
+	- None
+
+"Signal Dispatcher" #4 daemon prio=9 os_prio=0 cpu=0.25ms elapsed=736.96s tid=0x00007fa7f4204800 nid=0x11 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+   Locked ownable synchronizers:
+	- None
+
+"Service Thread" #5 daemon prio=9 os_prio=0 cpu=0.06ms elapsed=736.96s tid=0x00007fa7f4206800 nid=0x12 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+   Locked ownable synchronizers:
+	- None
+
+"C2 CompilerThread0" #6 daemon prio=9 os_prio=0 cpu=940.15ms elapsed=736.96s tid=0x00007fa7f4208800 nid=0x13 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+   Locked ownable synchronizers:
+	- None
+
+"C1 CompilerThread0" #14 daemon prio=9 os_prio=0 cpu=340.13ms elapsed=736.96s tid=0x00007fa7f420a800 nid=0x14 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+   Locked ownable synchronizers:
+	- None
+
+"Sweeper thread" #18 daemon prio=9 os_prio=0 cpu=0.10ms elapsed=736.96s tid=0x00007fa7f420c800 nid=0x15 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+   Locked ownable synchronizers:
+	- None
+
+"Common-Cleaner" #19 daemon prio=8 os_prio=0 cpu=3.81ms elapsed=736.94s tid=0x00007fa7f42ac000 nid=0x18 in Object.wait()  [0x00007fa7c9de4000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait(java.base@11.0.22-beta/Native Method)
+	- waiting on <0x0000000086431ce0> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@11.0.22-beta/ReferenceQueue.java:155)
+	- waiting to re-lock in wait() <0x0000000086431ce0> (a java.lang.ref.ReferenceQueue$Lock)
+	at jdk.internal.ref.CleanerImpl.run(java.base@11.0.22-beta/CleanerImpl.java:148)
+	at java.lang.Thread.run(java.base@11.0.22-beta/Thread.java:829)
+	at jdk.internal.misc.InnocuousThread.run(java.base@11.0.22-beta/InnocuousThread.java:161)
+
+   Locked ownable synchronizers:
+	- None
+
+"Catalina-utility-1" #24 prio=1 os_prio=0 cpu=67.74ms elapsed=735.77s tid=0x00007fa7f5206000 nid=0x27 waiting on condition  [0x00007fa7c85a9000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@11.0.22-beta/Native Method)
+	- parking to wait for  <0x000000008a3f30e0> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@11.0.22-beta/LockSupport.java:234)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(java.base@11.0.22-beta/AbstractQueuedSynchronizer.java:2123)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@11.0.22-beta/ScheduledThreadPoolExecutor.java:1182)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@11.0.22-beta/ScheduledThreadPoolExecutor.java:899)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@11.0.22-beta/ThreadPoolExecutor.java:1054)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@11.0.22-beta/ThreadPoolExecutor.java:1114)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@11.0.22-beta/ThreadPoolExecutor.java:628)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(java.base@11.0.22-beta/Thread.java:829)
+
+   Locked ownable synchronizers:
+	- None
+
+"Catalina-utility-2" #25 prio=1 os_prio=0 cpu=64.36ms elapsed=735.77s tid=0x00007fa77435f000 nid=0x28 waiting on condition  [0x00007fa76f0f9000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@11.0.22-beta/Native Method)
+	- parking to wait for  <0x000000008a3f30e0> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@11.0.22-beta/LockSupport.java:194)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(java.base@11.0.22-beta/AbstractQueuedSynchronizer.java:2081)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@11.0.22-beta/ScheduledThreadPoolExecutor.java:1177)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@11.0.22-beta/ScheduledThreadPoolExecutor.java:899)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@11.0.22-beta/ThreadPoolExecutor.java:1054)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@11.0.22-beta/ThreadPoolExecutor.java:1114)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@11.0.22-beta/ThreadPoolExecutor.java:628)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(java.base@11.0.22-beta/Thread.java:829)
+
+   Locked ownable synchronizers:
+	- None
+
+"container-0" #26 prio=5 os_prio=0 cpu=2.18ms elapsed=735.77s tid=0x00007fa7f5212000 nid=0x29 waiting on condition  [0x00007fa76eff8000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(java.base@11.0.22-beta/Native Method)
+	at org.apache.catalina.core.StandardServer.await(StandardServer.java:563)
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer$1.run(TomcatWebServer.java:197)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-Poller" #27 daemon prio=5 os_prio=0 cpu=47.55ms elapsed=735.58s tid=0x00007fa7f45e7000 nid=0x2e runnable  [0x00007fa76e6f0000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPoll.wait(java.base@11.0.22-beta/Native Method)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(java.base@11.0.22-beta/EPollSelectorImpl.java:120)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(java.base@11.0.22-beta/SelectorImpl.java:124)
+	- locked <0x000000008d799a48> (a sun.nio.ch.Util$2)
+	- locked <0x000000008d799878> (a sun.nio.ch.EPollSelectorImpl)
+	at sun.nio.ch.SelectorImpl.select(java.base@11.0.22-beta/SelectorImpl.java:136)
+	at org.apache.tomcat.util.net.NioEndpoint$Poller.run(NioEndpoint.java:796)
+	at java.lang.Thread.run(java.base@11.0.22-beta/Thread.java:829)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-Acceptor" #28 daemon prio=5 os_prio=0 cpu=0.22ms elapsed=735.58s tid=0x00007fa7f4e53000 nid=0x2f runnable  [0x00007fa76e5ef000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.ServerSocketChannelImpl.accept0(java.base@11.0.22-beta/Native Method)
+	at sun.nio.ch.ServerSocketChannelImpl.accept(java.base@11.0.22-beta/ServerSocketChannelImpl.java:533)
+	at sun.nio.ch.ServerSocketChannelImpl.accept(java.base@11.0.22-beta/ServerSocketChannelImpl.java:285)
+	at org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:542)
+	at org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:78)
+	at org.apache.tomcat.util.net.Acceptor.run(Acceptor.java:129)
+	at java.lang.Thread.run(java.base@11.0.22-beta/Thread.java:829)
+
+   Locked ownable synchronizers:
+	- <0x000000008d709ca8> (a java.util.concurrent.locks.ReentrantLock$NonfairSync)
+
+"DestroyJavaVM" #29 prio=5 os_prio=0 cpu=1327.96ms elapsed=735.57s tid=0x00007fa7f4028800 nid=0x8 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+   Locked ownable synchronizers:
+	- None
+
+"Attach Listener" #30 daemon prio=9 os_prio=0 cpu=0.46ms elapsed=369.38s tid=0x00007fa7a8001000 nid=0x50 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+   Locked ownable synchronizers:
+	- None
+
+"VM Thread" os_prio=0 cpu=58.90ms elapsed=736.97s tid=0x00007fa7f41e3000 nid=0xe runnable  
+
+"GC Thread#0" os_prio=0 cpu=22.85ms elapsed=736.98s tid=0x00007fa7f4040800 nid=0x9 runnable  
+
+"GC Thread#1" os_prio=0 cpu=21.34ms elapsed=736.68s tid=0x00007fa7bc001000 nid=0x1f runnable  
+
+"GC Thread#2" os_prio=0 cpu=11.39ms elapsed=736.39s tid=0x00007fa7bc004000 nid=0x21 runnable  
+
+"GC Thread#3" os_prio=0 cpu=16.85ms elapsed=736.39s tid=0x00007fa7bc005800 nid=0x22 runnable  
+
+"GC Thread#4" os_prio=0 cpu=5.75ms elapsed=735.65s tid=0x00007fa7bc00b000 nid=0x2a runnable  
+
+"GC Thread#5" os_prio=0 cpu=5.60ms elapsed=735.65s tid=0x00007fa7bc00c800 nid=0x2b runnable  
+
+"GC Thread#6" os_prio=0 cpu=5.04ms elapsed=735.65s tid=0x00007fa7bc00e000 nid=0x2c runnable  
+
+"GC Thread#7" os_prio=0 cpu=5.29ms elapsed=735.65s tid=0x00007fa7bc00f800 nid=0x2d runnable  
+
+"G1 Main Marker" os_prio=0 cpu=1.16ms elapsed=736.98s tid=0x00007fa7f4072000 nid=0xa runnable  
+
+"G1 Conc#0" os_prio=0 cpu=5.46ms elapsed=736.98s tid=0x00007fa7f4074000 nid=0xb runnable  
+
+"G1 Conc#1" os_prio=0 cpu=4.48ms elapsed=736.38s tid=0x00007fa7cc001000 nid=0x23 runnable  
+
+"G1 Conc#2" os_prio=0 cpu=4.21ms elapsed=736.38s tid=0x00007fa7cc002800 nid=0x24 runnable  
+
+"G1 Conc#3" os_prio=0 cpu=4.81ms elapsed=736.38s tid=0x00007fa7cc004000 nid=0x25 runnable  
+
+"G1 Refine#0" os_prio=0 cpu=0.20ms elapsed=736.97s tid=0x00007fa7f4118000 nid=0xc runnable  
+
+"G1 Young RemSet Sampling" os_prio=0 cpu=101.70ms elapsed=736.97s tid=0x00007fa7f411a000 nid=0xd runnable  
+"VM Periodic Task Thread" os_prio=0 cpu=459.68ms elapsed=736.94s tid=0x00007fa7f42a5800 nid=0x17 waiting on condition  
+
+JNI global refs: 24, weak refs: 0
+
