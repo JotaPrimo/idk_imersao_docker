@@ -29,9 +29,12 @@ Como usar o modo interativo ao executar um container
 
 2.11 Como criar e executar em modo iterativo um container, tudo num unico comando 
 
-22.12 
+2.12 
     Rodando banco de dados com variaveis de ambiente, sei que devo usar -e para definir a variavel
     além disso preciso consultar a documentação para ver quais variaveis posso definir o valor, cada nova variavel 
     de ambiente exige um novo -e
+
+2.14. Visualizando estatísticas e processos
+
 
 
