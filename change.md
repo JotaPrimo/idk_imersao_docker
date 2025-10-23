@@ -37,4 +37,8 @@ Como usar o modo interativo ao executar um container
 2.14. Visualizando estatísticas e processos
 
 
+# entrando na parte de volumes
+Serve para registrar dados de forma persistente, por que ao pausar o container, seus dados são deletados, ao criar um volume
+os dados se mantém mesmo depois que o container é parado. Posso usar para compartilhar dados entre os container também
 
+volumes são isolados do cotainer, ou seja, se o container for invadido, o invasor não terá acesso ao host
